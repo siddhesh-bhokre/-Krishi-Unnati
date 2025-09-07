@@ -1,0 +1,9 @@
+
+{
+  "name": "Krishi Unnati",
+  "description": "An all-in-one AI assistant for Indian farmers. Krishi Unnati provides visual pest diagnostics, personalized crop advice, irrigation planning, market price forecasts, and post-harvest processing guides to enhance productivity and profitability.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

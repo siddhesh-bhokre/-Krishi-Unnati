@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krishi Unnati - All-in-One AI Farming Assistant</title>
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#22543D">
+    <link rel="apple-touch-icon" href="https://placehold.co/192x192/22543D/FFFFFF/png?text=KU">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      :root {
+        --background: #F7F9F9; /* Lighter, cleaner background */
+        --foreground: #1F2937; /* Dark Gray */
+        --card: #FFFFFF;
+        --card-foreground: #1F2937;
+        --primary: #22543D; /* Forest Green */
+        --primary-foreground: #FFFFFF;
+        --secondary: #D97706; /* Sunflower Yellow/Orange */
+        --secondary-foreground: #1F2937;
+        --border: #E5E7EB; /* Light Gray */
+        --ring: #FBBF24; /* Amber for focus rings */
+        --muted: #6B7280; /* Muted gray for secondary text */
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--background);
+        color: var(--foreground);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      /* Simple prose styles for markdown rendering */
+      .prose { color: inherit; }
+      .prose h1, .prose h2, .prose h3 { font-weight: 700; margin-top: 1.25em; margin-bottom: 0.5em; }
+      .prose h1 { font-size: 1.5rem; }
+      .prose h2 { font-size: 1.25rem; }
+      .prose h3 { font-size: 1.1rem; }
+      .prose p { margin-bottom: 1em; line-height: 1.7; }
+      .prose ul, .prose ol { margin-left: 1.5rem; margin-bottom: 1em; }
+      .prose ul { list-style-type: disc; }
+      .prose ol { list-style-type: decimal; }
+      .prose strong { font-weight: 700; }
+      .prose a { color: var(--primary); text-decoration: underline; }
+      .prose code { background-color: #F3F4F6; padding: 0.2em 0.4em; border-radius: 0.25rem; }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+    "marked": "https://esm.sh/marked@13.0.2",
+    "@google/genai": "https://esm.run/@google/genai",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
